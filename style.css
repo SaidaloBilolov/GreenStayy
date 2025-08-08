@@ -1,0 +1,614 @@
+@import url('https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header stillari */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: #fff;
+    flex-wrap: wrap;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 50px; /* Adjust the height of the logo as needed */
+    width: auto; /* Maintain the aspect ratio */
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav li a {
+    text-decoration: none;
+    color: #555;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+}
+
+.main-nav li a:hover {
+    color: #4CAF50;
+}
+
+/* Hero section stillari */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 5%;
+    background-color: #f8f8f8;
+    flex-direction: row;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content .subtitle {
+    font-size: 1rem;
+    color: #FF5722;
+    font-weight: 600;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    color: #2D3748;
+    line-height: 1.2;
+    margin: 0.5rem 0;
+    font-family: 'Volkhov', serif;
+}
+
+.hero-content .description {
+    color: #718096;
+    font-size: 1rem;
+    max-width: 450px;
+    font-family: 'Poppins';
+    font-size: 25px;
+}
+
+.hero-buttons {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: "Open Sans", sans-serif;
+}
+
+.btn-secondary {
+    background-color: #FFC107;
+    color: #fff;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.play-demo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+}
+
+.play-icon {
+    background-color: #FF5722;
+    color: #fff;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 0.5rem;
+}
+
+/* Services section stillari */
+.services-section {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+.services-section .category {
+    color: #FF5722;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+}
+
+.services-section h2 {
+    font-size: 2.5rem;
+    color: #2D3748;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+/* Hamburger menyu stillari */
+.hamburger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.hamburger-menu .bar {
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hero rasm stillari */
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* --- Mobile versiyasi uchun stil --- */
+
+@media (max-width: 768px) {
+    .header {
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .main-nav {
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        background-color: #fff;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        z-index: 1000;
+    }
+
+    .main-nav.active {
+        display: flex;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+    }
+
+    .main-nav li a {
+        display: block;
+        padding: 1rem;
+        border-bottom: 1px solid #eee;
+    }
+
+    .header-actions {
+        display: none;
+
+    }
+
+    .hamburger-menu {
+        display: flex;
+    }
+
+    .hero-section {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    /* Mobil versiyada h1 uchun stil */
+    .hero-content h1 {
+        font-size: 2.5rem; /* Shrift o'lchamini kichraytirish */
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 80%;
+        margin-bottom: 2rem;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn-secondary, .play-demo {
+        width: 100%;
+    }
+}
+/* ... avvalgi stillar ... */
+
+.header-actions {
+    display: flex; /* Elementlarni yonma-yon joylashtirish uchun */
+    align-items: center;
+    gap: 1rem; /* Elementlar orasidagi masofa */
+}
+
+.btn-primary {
+    background-color: transparent; /* Fon rangi shaffof */
+    color: #333;
+    border: 1px solid #333; /* Chegara rangi */
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+#language {
+    border: 1px solid #333;
+    padding: 0.5rem;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* --- Mobil versiyada .header-actionsni yashirishni davom ettiramiz --- */
+@media (max-width: 768px) {
+    .header-actions {
+        display: none;
+    }
+    /* ... qolgan mobil stillar ... */
+}
+
+/* ... qolgan stillar ... */
+
+.open{
+    font-family: "Open Sans", sans-serif;
+}
+.pop{
+    font-family: 'Poppins';
+    font-size: 21px;
+}
+/* --- Destinations section stillari --- */
+.destinations-section {
+    padding: 4rem 5%;
+    text-align: center;
+}
+
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.destination-card {
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-15px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.card-content {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.card-content h4 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.card-content p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+    color: #718096;
+}
+
+.card-content .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #FF5722;
+}
+
+/* --- Booking section stillari --- */
+.booking-section {
+    padding: 4rem 5%;
+}
+
+.booking-section .container {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+.booking-content {
+    flex: 1;
+}
+
+.booking-content .subtitle {
+    color: #FF5722;
+    font-weight: 600;
+}
+
+.booking-content h2 {
+    font-size: 3rem;
+    color: #2D3748;
+    line-height: 1.2;
+    margin-top: 0.5rem;
+}
+
+.steps-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.step-item img {
+    width: 50px;
+    height: 50px;
+}
+
+.step-text h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.step-text p {
+    margin: 0.2rem 0;
+    color: #718096;
+}
+
+.booking-image {
+    flex: 1;
+    position: relative;
+}
+
+.booking-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.trip-card {
+    position: absolute;
+    bottom: 2rem;
+    left: -2rem;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 250px;
+}
+
+/* --- Mobil versiya uchun stillar (media query) --- */
+@media (max-width: 768px) {
+    .destinations-grid {
+        grid-template-columns: 1fr; /* Mobil uchun 1 ustunli tartib */
+    }
+
+    .booking-section .container {
+        flex-direction: column; /* Mobil uchun ustunli tartib */
+    }
+
+    .booking-image {
+        order: -1; /* Rasmni tepaga o'tkazish */
+    }
+
+    .booking-content h2 {
+        font-size: 2rem;
+    }
+
+    .trip-card {
+        bottom: auto;
+        top: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+    }
+}
+.category1{
+    font-family: "Poppins";
+}
+.top1{
+    font-family: "Volkhov", serif;
+}
+/* --- Footer stillari --- */
+.footer {
+    background-color: #f8f8f8;
+    padding: 4rem 5%;
+    color: #5E6282;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.footer-logo-block {
+    flex-basis: 30%;
+}
+
+.footer-logo {
+    font-family: 'Volkhov', serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #000;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.footer-logo-block p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.footer-links {
+    display: flex;
+    gap: 4rem;
+}
+
+.link-column h4 {
+    color: #000;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.link-column ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.link-column li {
+    margin-bottom: 0.5rem;
+}
+
+.link-column a {
+    text-decoration: none;
+    color: #5E6282;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.link-column a:hover {
+    color: #FF5722;
+}
+
+.footer-social-app {
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.social-icons a img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a img:hover {
+    transform: translateY(-5px);
+}
+
+.footer-social-app h4 {
+    font-size: 1rem;
+    color: #5E6282;
+    margin-bottom: 1rem;
+}
+
+.app-downloads {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.app-downloads a img {
+    width: 120px;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #ddd;
+    margin-top: 2rem;
+}
+
+/* --- Mobil versiya uchun stillar (media query) --- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 3rem;
+        text-align: center;
+    }
+
+    .footer-logo-block {
+        flex-basis: 100%;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 2rem;
+        width: 100%;
+    }
+
+    .link-column {
+        width: 100%;
+    }
+
+    .link-column ul {
+        text-align: center;
+    }
+}

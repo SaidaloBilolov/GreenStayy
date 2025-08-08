@@ -1,0 +1,130 @@
+/* Destinations sahifasining umumiy stillari */
+.destinations-page-hero {
+    text-align: center;
+    padding: 5rem 5%;
+    background-color: #f0f4f0;
+}
+
+.destinations-page-hero h1 {
+    font-size: 3.5rem;
+    color: #2D3748;
+    font-family: 'Volkhov', serif;
+}
+
+.destinations-page-hero p {
+    font-size: 1.2rem;
+    color: #5E6282;
+}
+
+.destinations-list-section .container {
+    display: flex;
+    gap: 2rem;
+    padding: 3rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sidebar {
+    width: 300px;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.filter-group {
+    margin-bottom: 2rem;
+}
+
+.filter-group h4 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.filter-button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+}
+
+.filter-button:hover {
+    background-color: #66BB6A;
+}
+
+.destinations-grid {
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+/* Oldingi sahifadagi destination-card stillarini shu yerga qo'shamiz */
+.destination-card {
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-15px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 200px; /* Rasmlar uchun qat'iy balandlik */
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.card-content h4 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.card-content p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+    color: #718096;
+}
+
+.card-content .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #FF5722;
+}
+
+/* Mobil versiya uchun stillar */
+@media (max-width: 768px) {
+    .destinations-list-section .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+}

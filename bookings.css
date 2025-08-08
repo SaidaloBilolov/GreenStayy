@@ -1,0 +1,121 @@
+/* Bookings sahifasining umumiy stillari */
+.bookings-page-hero {
+    text-align: center;
+    padding: 5rem 5%;
+    background-color: #f0f4f0;
+}
+
+.bookings-page-hero h1 {
+    font-size: 3.5rem;
+    color: #2D3748;
+    font-family: 'Volkhov', serif;
+}
+
+.bookings-page-hero p {
+    font-size: 1.2rem;
+    color: #5E6282;
+}
+
+.bookings-list-section {
+    padding: 3rem 5%;
+}
+
+.bookings-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.booking-card {
+    display: flex;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    align-items: center;
+    gap: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.booking-card:hover {
+    transform: translateY(-5px);
+}
+
+.booking-card-image img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.booking-card-content {
+    flex-grow: 1;
+}
+
+.booking-card-content h4 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #2D3748;
+}
+
+.booking-card-content p {
+    margin: 0.5rem 0;
+    color: #718096;
+    font-size: 1rem;
+}
+
+.booking-card-content .status {
+    font-weight: bold;
+    color: #4CAF50;
+    font-size: 1.1rem;
+}
+
+.booking-card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.btn-secondary {
+    padding: 0.8rem 1.5rem;
+    background-color: #FFC107;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.btn-cancel {
+    background-color: #E53E3E;
+}
+
+.btn-cancel:hover {
+    background-color: #C53030;
+}
+
+.no-bookings-message {
+    text-align: center;
+    padding: 5rem 0;
+    color: #718096;
+    font-size: 1.2rem;
+}
+
+/* Mobil versiya uchun stillar */
+@media (max-width: 768px) {
+    .booking-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .booking-card-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .booking-card-actions {
+        flex-direction: row;
+        width: 100%;
+        justify-content: center;
+    }
+}

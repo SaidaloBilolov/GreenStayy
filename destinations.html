@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Green Stay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="destinations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <a href="index.html">
+            <img src="images/img.png" alt="Green Stay Logo">
+        </a>
+    </div>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="hotels.html">Hotels</a></li>
+            <li><a href="flights.html">Flights</a></li>
+            <li><a href="bookings.html">Bookings</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </nav>
+    <div class="header-actions">
+        <a href="#" class="btn btn-primary">Sign up</a>
+        <select name="language" id="language">
+            <option value="en">EN</option>
+            <option value="uz">UZ</option>
+        </select>
+    </div>
+    <button class="hamburger-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+</header>
+
+<main>
+    <section class="destinations-page-hero">
+        <h1>Our Eco Destinations</h1>
+        <p>Discover eco-friendly travel packages and unique experiences around the world.
+        </p>
+    </section>
+
+    <section class="destinations-list-section">
+        <div class="container">
+            <aside class="sidebar">
+                <h3>Filters</h3>
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <input type="range" id="price-range" min="0" max="10000" value="5000">
+                    <p>$<span id="price-value">5000</span></p>
+                </div>
+                <div class="filter-group">
+                    <h4>Trip Duration</h4>
+                    <label><input type="checkbox" name="duration" value="short"> 1-7 days</label>
+                    <label><input type="checkbox" name="duration" value="medium"> 8-14 days</label>
+                    <label><input type="checkbox" name="duration" value="long"> 15+ days</label>
+                </div>
+                <div class="filter-group">
+                    <h4>Amenities</h4>
+                    <label><input type="checkbox" name="amenities" value="solar"> Solar Power</label>
+                    <label><input type="checkbox" name="amenities" value="water"> Water-saving facilities</label>
+                </div>
+                <button class="filter-button">Apply Filters</button>
+            </aside>
+
+            <div class="destinations-grid" id="destinations-container">
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="js/main.js"></script>
+<script src="js/destinations.js"></script>
+</body>
+</html>
